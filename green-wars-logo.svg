@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" shape-rendering="crispEdges">
-<rect width="1200" height="520" fill="#0f380f"/>
+<rect width="1200" height="520" fill="#000000"/>
 <rect x="12" y="12" width="1176" height="496" fill="none" stroke="#9bbc0f" stroke-width="12"/>
 <rect x="28" y="28" width="1144" height="464" fill="none" stroke="#306230" stroke-width="6"/>
 <!-- striped Game Boy sky -->
