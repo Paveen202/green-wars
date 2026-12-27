@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#0f380f">
+<meta name="theme-color" content="#000000">
 <title>GREEN WARS</title>
 <meta name="description" content="GREEN WARS — classic Game Boy-inspired retro war game.">
 <meta property="og:title" content="GREEN WARS">
 <meta property="og:description" content="The official GREEN WARS retro pixel-art game.">
-<meta property="og:image" content="green-wars-logo.svg">
-<link rel="icon" type="image/svg+xml" href="green-wars-icon.svg">
-<link rel="apple-touch-icon" href="green-wars-icon.svg">
+<meta property="og:image" content="green-wars-logo.svg?v=official-logo-black-1">
+<link rel="icon" type="image/svg+xml" href="green-wars-icon.svg?v=official-logo-black-1">
+<link rel="apple-touch-icon" href="green-wars-icon.svg?v=official-logo-black-1">
 <style>
 :root{--dark:#0f380f;--mid:#306230;--light:#8bac0f;--pale:#9bbc0f;--paper:#d7e8a4}
 *{box-sizing:border-box}body{margin:0;background:#0b160d;color:var(--paper);font-family:monospace;display:flex;justify-content:center;min-height:100vh;padding:14px;background-image:radial-gradient(#19361b 1px,transparent 1px);background-size:5px 5px}
@@ -40,7 +40,7 @@ h1,.hero h2,.panel h3,.purchase-dialog h2{text-shadow:2px 2px 0 #071007,4px 4px 
 </style>
 </head>
 <body><main id="shell">
-<header><div><img class="brand-logo" src="./green-wars-logo.svg?v=logo-20261227" alt="GREEN WARS retro pixel-art logo" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'block\'"><strong class="logo-fallback" style="display:none;font-size:clamp(22px,5vw,38px);letter-spacing:3px;color:#9bbc0f">GREEN WARS</strong><div class="sub">RETRO COMMAND // 1989</div></div><div class="chip">DMG-01<br>SEA OPS</div></header>
+<header><div><img class="brand-logo" src="./green-wars-logo.svg?v=official-logo-black-1?v=logo-20261227" alt="GREEN WARS retro pixel-art logo" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'block\'"><strong class="logo-fallback" style="display:none;font-size:clamp(22px,5vw,38px);letter-spacing:3px;color:#9bbc0f">GREEN WARS</strong><div class="sub">RETRO COMMAND // 1989</div></div><div class="chip">DMG-01<br>SEA OPS</div></header>
 <div id="screen"></div>
 <div class="foot"><span>PIXEL FLEET SYSTEMS</span><span>ARCADE • STRATEGY • COMMAND</span><span>V1.0</span></div>
 </main>
@@ -157,7 +157,7 @@ message('VEHICLE CHANGED: '+next.name+' — AMMO '+state.vehicleAmmo[state.activ
 
 function menu(){
 state.running=false;state.inBattle=false;
-screen.innerHTML='<section class="hero"><img class="hero-logo" src="./green-wars-logo.svg?v=logo-20261227" alt="GREEN WARS retro pixel-art logo" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'block\'"><strong class="logo-fallback" style="display:none;font-size:clamp(22px,5vw,38px);letter-spacing:3px;color:#9bbc0f">GREEN WARS</strong><div class="sub">RETRO COMMAND // 1989</div><p>Command your forces across land, sea, air and water.<br>Same original GREEN SEA graphics. New battles.</p>'+btn('START MISSION','select-area')+'</section><div class="panel"><h3>WAR CHEST</h3><div class="hud"><span>COINS: <b>'+state.coins+'</b> ◉</span><span>WIN MORE · LOSE LESS</span></div>'+btn('WEAPONS & EQUIPMENT','weapons',true)+'</div><div class="help">MOVE: ARROW KEYS / WASD · FIRE: SPACE OR FIRE BUTTON · Enemy vehicle collisions end the mission.</div>';
+screen.innerHTML='<section class="hero"><img class="hero-logo" src="./green-wars-logo.svg?v=official-logo-black-1?v=logo-20261227" alt="GREEN WARS retro pixel-art logo" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'block\'"><strong class="logo-fallback" style="display:none;font-size:clamp(22px,5vw,38px);letter-spacing:3px;color:#9bbc0f">GREEN WARS</strong><div class="sub">RETRO COMMAND // 1989</div><p>Command your forces across land, sea, air and water.<br>Same original GREEN SEA graphics. New battles.</p>'+btn('START MISSION','select-area')+'</section><div class="panel"><h3>WAR CHEST</h3><div class="hud"><span>COINS: <b>'+state.coins+'</b> ◉</span><span>WIN MORE · LOSE LESS</span></div>'+btn('WEAPONS & EQUIPMENT','weapons',true)+'</div><div class="help">MOVE: ARROW KEYS / WASD · FIRE: SPACE OR FIRE BUTTON · Enemy vehicle collisions end the mission.</div>';
 }
 function areaMenu(){
 state.running=false;state.inBattle=false;
